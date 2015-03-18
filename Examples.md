@@ -1,0 +1,1 @@
+You can view some typical usage of the API client in the following examples.
