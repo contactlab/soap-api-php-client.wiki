@@ -1,3 +1,4 @@
+```php
 <?php
 
 // This example needs to be filled with proper values.
