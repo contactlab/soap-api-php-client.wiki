@@ -1,5 +1,7 @@
 You can view some typical usage of the API client in the following examples.
 
+[Subscriber source creation][CreateSubscriberSource]
+
 ### Campaign creation
 
 ```php
@@ -67,6 +69,8 @@ echo "Campaign: " . $newCampaign->return->name . " created with id: " . $newCamp
 
 ```
 
+[CreateSubscriberSource]: CreateSubscriberSource
+
 ### Subscriber source creation
 
 ```
@@ -86,8 +90,6 @@ use ContactLab\Api\Client\Sender;
 use ContactLab\Api\Client\Recipients;
 use ContactLab\Api\Client\EmailMessage;
 use ContactLab\Api\Client\createMessageModel;
-use ContactLab\Api\Client\
-use ContactLab\Api\Client\
 
 $clabService = new ClabService();
 $btoken = new borrowToken();
