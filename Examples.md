@@ -1,7 +1,5 @@
 You can view some typical usage of the API client in the following examples.
 
-[Subscriber source creation][CreateSubscriberSource]
-
 ### Campaign creation
 
 ```php
@@ -68,8 +66,6 @@ $newCampaign = $clabService->createCampaign($crtCampaign);
 echo "Campaign: " . $newCampaign->return->name . " created with id: " . $newCampaign->return->identifier;
 
 ```
-
-[CreateSubscriberSource]: CreateSubscriberSource
 
 ### Subscriber source creation
 
