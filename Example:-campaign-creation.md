@@ -45,7 +45,7 @@ $emailMessage->preferredContent = {{a preferred content}};   // e.g. PreferredCo
 
 $msgModel = new createMessageModel();
 $msgModel->token = $token;
-$msgModel->model = $emailMessage;
+$msgModel->model = new \SoapVar($emailMessage, SOAP_ENC_OBJECT, 'EmailMessage', 'domain.ws.api.contactlab.com');
 
 $msgModel = $clabService->createMessageModel($msgModel);
 
