@@ -4,9 +4,6 @@
 // This example needs to be filled with proper values.
 // Please read the documentation for further information.
 
-use ContactLab\Api\Client\ClabService;
-use ContactLab\Api\Client\borrowToken;
-
 $clabService = new ClabService();
 $btoken = new borrowToken();
 
