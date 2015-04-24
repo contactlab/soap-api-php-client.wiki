@@ -4,18 +4,6 @@
 // This example needs to be filled with proper values.
 // Please read the documentation for further information.
 
-use ContactLab\Api\Client\ClabService;
-use ContactLab\Api\Client\borrowToken;
-use ContactLab\Api\Client\SubscriberSourceField;
-use ContactLab\Api\Client\addSubscriberSource;
-use ContactLab\Api\Client\SubscriberSource;
-use ContactLab\Api\Client\SubscriberSourceFilter;
-use ContactLab\Api\Client\addSubscriberSourceFilter;
-use ContactLab\Api\Client\Sender;
-use ContactLab\Api\Client\Recipients;
-use ContactLab\Api\Client\EmailMessage;
-use ContactLab\Api\Client\createMessageModel;
-
 $clabService = new ClabService();
 $btoken = new borrowToken();
 
