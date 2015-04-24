@@ -4,12 +4,6 @@
 // This example needs to be filled with proper values.
 // Please read the documentation for further information.
 
-use ContactLab\Api\Client\ClabService;
-use ContactLab\Api\Client\borrowToken;
-use ContactLab\Api\Client\getSubscriber;
-use ContactLab\Api\Client\updateSubscriber;
-use ContactLab\Api\Client\updateSubscriber;
-
 $clabService = new ClabService();
 $btoken = new borrowToken();
 
