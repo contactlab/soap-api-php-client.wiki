@@ -4,15 +4,6 @@
 // This example needs to be filled with proper values.
 // Please read the documentation for further information.
 
-use ContactLab\Api\Client\ClabService;
-use ContactLab\Api\Client\borrowToken;
-use ContactLab\Api\Client\Sender;
-use ContactLab\Api\Client\Recipients;
-use ContactLab\Api\Client\EmailMessage;
-use ContactLab\Api\Client\createMessageModel;
-use ContactLab\Api\Client\Campaign;
-use ContactLab\Api\Client\createCampaign;
-
 $clabService = new ClabService();
 $btoken = new borrowToken();
 
