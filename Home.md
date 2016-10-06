@@ -1,3 +1,3 @@
-This is the reference documentation for *contactlab/soap-api-php-client* package.
+This page wil be dismissed soon. 
 
-In this wiki you can find a list of the most common usage examples.
+For a detailed list of the most common usage example, please refer to the new page [SOAP API samples](https://github.com/contactlab/soap-api-samples).
